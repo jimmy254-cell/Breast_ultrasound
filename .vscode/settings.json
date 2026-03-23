@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "/Users/jimmy/breast_ultrasound_project/venv/bin/python",
+  "python.analysis.extraPaths": [
+    "/Users/jimmy/breast_ultrasound_project"
+  ]
+}
